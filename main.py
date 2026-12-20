@@ -1,31 +1,29 @@
-"""Mom just learned to text: one line, written verbatim.
+"""Mom has discovered the group chat.
 
-Field note: the group chat is the joke, caps and all.
+One proud first message, and Sunday dinner quietly becomes
+a neighborhood event with a seating problem.
 """
 
-import os
+from pathlib import Path
 
-ENTRY = (
-    "MOM HERE. I learned texting. Your sister says do NOT send this to "
-    "everyone, so I am sending it to everyone to ask why."
-)
-
-assert 1 <= len(ENTRY) <= 120, len(ENTRY)
+TEXT = "HELLO LOVE, MOM TYPING. I found the group chat, so Sunday dinner is now mandatory for 47 people. Bring chairs."
+CAP = 120  # gate ceiling for this message
 
 
-def main():
-    try:
-        os.makedirs("/output", exist_ok=True)
-        path = "/output/entry.txt"
-        with open(path, "w", encoding="utf-8") as fh:
-            fh.write(ENTRY + "\n")
-    except OSError:
-        os.makedirs("output", exist_ok=True)
-        path = "output/entry.txt"
-        with open(path, "w", encoding="utf-8") as fh:
-            fh.write(ENTRY + "\n")
-    print(path, len(ENTRY))
+def send() -> None:
+    if not 1 <= len(TEXT) <= CAP:
+        raise ValueError(len(TEXT))
+    for folder in (Path("/output"), Path("output")):
+        try:
+            folder.mkdir(parents=True, exist_ok=True)
+            destination = folder / "entry.txt"
+            destination.write_text(TEXT + "\n", encoding="utf-8")
+            print(f"sent to {destination} ({len(TEXT)} chars)")
+            return
+        except OSError:
+            continue
+    raise RuntimeError("the message had nowhere to land")
 
 
 if __name__ == "__main__":
-    main()
+    send()
