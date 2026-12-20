@@ -18,7 +18,13 @@ GATE_MAX = 120
 
 
 def check_gate(text: str) -> str:
-    """Refuse to send a message the gate would reject."""
+    """Refuse to send a message the gate would reject.
+
+    One line only, too: Mom sends one text at a time, and
+    the punchline cannot survive a follow-up correction.
+    """
+    if "\n" in text:
+        raise ValueError("message must stay on one line")
     if not text.strip():
         raise ValueError("empty message")
     if len(text) > GATE_MAX:
