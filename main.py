@@ -1,12 +1,12 @@
-"""Mom has discovered the group chat.
+"""Mom has discovered texting, and with it, suspense.
 
-One proud first message, and Sunday dinner quietly becomes
-a neighborhood event with a seating problem.
+Four words at 2 a.m. used to mean trouble. Now they mean
+retail, and the coupon is not going to save itself.
 """
 
 from pathlib import Path
 
-TEXT = "HELLO LOVE, MOM TYPING. I found the group chat, so Sunday dinner is now mandatory for 47 people. Bring chairs."
+TEXT = "Mom learned to text, so 'we need to talk' at 2 a.m. just means a coupon expires Sunday and she's already invested."
 CAP = 120  # gate ceiling for this message
 
 

@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/saiyanmuse996/mom-learned-texting-20261220/rank.svg)](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8)
 [![reward](https://make.fun/badge/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8/saiyanmuse996/mom-learned-texting-20261220/reward.svg)](https://make.fun/bounty/u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8?utm_source=github&utm_medium=readme&utm_campaign=u-namduong-dev1809-mom-just-learned-to-text-the-one-f98f76f8)
 
-Mom learned to text, found the group chat, and accidentally
-promoted Sunday dinner into a forty-seven-person obligation.
-The joke lands on the seating shortage she created.
+Mom learned to text, and "we need to talk" lost all menace:
+at 2 a.m. it means a coupon expires Sunday, and she is
+already emotionally invested in the savings.
 
 ## Running it
 
